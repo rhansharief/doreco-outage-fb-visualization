@@ -1,0 +1,17 @@
+{
+  "name": "doreco-facebook-collector",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Collect DORECO's visible Facebook advisories into reviewable outage datasets.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "collect": "node collector.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.facebook-profile/
+output/
+.DS_Store
+dist/
+coverage/
+*.log
+.env
+.env.*
+!.env.example

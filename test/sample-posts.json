@@ -1,0 +1,31 @@
+{
+  "posts": [
+    {
+      "id": "sample-advisory-1",
+      "sourceUrl": "https://www.facebook.com/DORECO/posts/sample-1",
+      "sourceTimestamp": "February 12, 2026 at 9:00 AM",
+      "publishedAt": "2026-02-12T01:00:00.000Z",
+      "message": "SCHEDULED POWER INTERRUPTION\nDATE: February 14, 2026\nTIME: 8:00 AM - 5:00 PM\nAFFECTED AREAS: Brgys. Bobon and Dahican, Mati City\nREASON: NGCP transmission line maintenance",
+      "images": [],
+      "collectedAt": "2026-08-19T04:00:00.000Z"
+    },
+    {
+      "id": "sample-restoration-1",
+      "sourceUrl": "https://www.facebook.com/DORECO/posts/sample-2",
+      "sourceTimestamp": "February 14, 2026 at 5:30 PM",
+      "publishedAt": "2026-02-14T09:30:00.000Z",
+      "message": "POWER HAS BEEN RESTORED in Brgy. Bobon, Mati City.",
+      "images": [],
+      "collectedAt": "2026-08-19T04:00:00.000Z"
+    },
+    {
+      "id": "sample-unrelated-1",
+      "sourceUrl": "https://www.facebook.com/DORECO/posts/sample-3",
+      "sourceTimestamp": "February 15, 2026 at 10:00 AM",
+      "publishedAt": "2026-02-15T02:00:00.000Z",
+      "message": "Our customer service office is open from Monday to Friday.",
+      "images": [],
+      "collectedAt": "2026-08-19T04:00:00.000Z"
+    }
+  ]
+}
